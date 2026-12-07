@@ -231,8 +231,11 @@ button:hover {
     .hero .prev,
     .hero .next {
         top: auto;
-        bottom: 10px;
+        bottom: 40px;
         transform: none;
+    }
+    .hero .prev{
+        left: 10px;
     }
 }
 
